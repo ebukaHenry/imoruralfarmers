@@ -40,7 +40,7 @@ export default function About() {
 
        <section className="px-4 py-8 mx-auto max-w-6xl">
       {/* Existing About Us Content */}
-      <h2 className="text-2xl font-bold text-gray-700 mb-3 text-center">Our Vision</h2>
+      <h2 className="text-2xl font-bold text-gray-700 mb-3 text-center">Our Leadership</h2>
       <p className="text-gray-600 leading-relaxed">
         We are dedicated to making a lasting impact through transparency and strong leadership.
       </p>
