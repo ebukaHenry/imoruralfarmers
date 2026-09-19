@@ -37,6 +37,34 @@ export default function About() {
           <div className="text-5xl text-center md:text-right">🤝</div>
         </div>
       </div>
+
+       <section className="px-4 py-8 mx-auto max-w-6xl">
+      {/* Existing About Us Content */}
+      <h2 className="text-2xl font-bold text-gray-700 mb-3 text-center">Our Vision</h2>
+      <p className="text-gray-600 leading-relaxed">
+        We are dedicated to making a lasting impact through transparency and strong leadership.
+      </p>
+
+      {/* New Mobile-Responsive PDF Download Card */}
+      <div className="mt-6 p-4 md:p-6 bg-gray-50 border border-gray-200 rounded-xl flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <h3 className="text-base font-semibold text-gray-800">Meet Our Leadership</h3>
+          <p className="text-sm text-gray-600 mt-0.5">
+            Download our official PDF profile to read about the visionaries and CEOs leading our NGO company.
+          </p>
+        </div>
+        
+        <a 
+          href="/IRFDF Company Profile.pdf" 
+          download="NGO_CEO_Profile.pdf"
+          className="w-full md:w-auto inline-flex items-center justify-center px-5 py-3 bg-green-600 hover:bg-green-700 text-white font-medium text-sm rounded-lg shadow-sm transition-colors duration-200 text-center shrink-0"
+        >
+          📥 Download CEO Profiles (PDF)
+        </a>
+      </div>
+    </section>
+  
+
     </section>
   )
 }
