@@ -69,12 +69,24 @@ export default function GetInvolved() {
         <div className="bg-gradient-to-r from-primary to-secondary text-white p-8 md:p-12 rounded-lg text-center">
           <h3 className="text-2xl md:text-3xl font-bold mb-4">Ready to Make a Difference?</h3>
           <p className="mb-6 text-lg opacity-95">Join thousands of supporters helping farmers build better futures.</p>
+          <div className="flex flex-col md:flex-row justify-center gap-4">
           <button
             onClick={() => setShowDonationModal(true)}
             className="bg-accent text-primary font-bold py-3 px-8 rounded-lg hover:bg-yellow-300 transition transform hover:scale-105"
           >
             Start Supporting Today
           </button>
+
+          {/* Partnership & Membership Button */}
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeDlqqwXY1wVtJnTqHR8ndSez41ddrorzd1JACk8lY2tCGMYg/viewform?usp=header"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-accent text-primary font-bold py-3 px-8 rounded-lg hover:bg-yellow-300 transition transform hover:scale-105"
+          >
+            Partnership & Membership
+          </a>
+          </div>
         </div>
         {/* Donation Modal triggered from this section */}
         <DonationModal isOpen={showDonationModal} onClose={() => setShowDonationModal(false)} />
